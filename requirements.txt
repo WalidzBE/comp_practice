@@ -1,0 +1,11 @@
+numpy
+pandas
+qiskit
+qiskit-aer
+qiskit-ibm-runtime
+qrisp
+matplotlib
+networkx
+scikit-learn
+ipykernel
+seaborn
